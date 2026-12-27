@@ -1,112 +1,254 @@
-<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PT XYZ | Laporan Keuangan 2025</title>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Kompetensi 3 Pengantar Bisnis dan Manajemen Prodi Akuntansi UMY</title>
 <style>
-:root{--navy:#17324d;--blue:#245b83;--bg:#f3f6f9;--card:#fff;--ink:#1d2935;--muted:#647383;--line:#dce4eb;--green:#16856b}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:linear-gradient(110deg,#17324d,#245b83);color:#fff;padding:20px 26px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
-header h1{margin:0;font-size:21px}header p{margin:5px 0 0;color:#dbe8f2;font-size:13px}
-.pill{border:1px solid #aac1d3;border-radius:30px;padding:7px 12px;font-size:12px}
-.layout{display:grid;grid-template-columns:225px 1fr;min-height:calc(100vh - 82px)}
-nav{background:#fff;border-right:1px solid var(--line);padding:18px 12px}
-nav button{display:block;width:100%;text-align:left;background:transparent;border:0;padding:12px 13px;margin:3px 0;border-radius:8px;color:#34485a;cursor:pointer;font-size:14px}
-nav button.active,nav button:hover{background:#eaf1f7;color:var(--navy);font-weight:bold}
-main{padding:24px;max-width:1250px;width:100%;margin:auto}
-.page{display:none}.page.active{display:block}.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-h2{margin:0 0 5px;font-size:23px;color:var(--navy)}.sub{color:var(--muted);font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:0 2px 7px #17324d0a}
-.kpi .label{font-size:12px;color:var(--muted)}.kpi .value{font-size:24px;font-weight:bold;color:var(--navy);margin:9px 0 3px}.kpi small{color:var(--muted)}
-.two{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.card h3{margin:0 0 14px;font-size:16px;color:var(--navy)}
-table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}th{background:#f2f6f9;color:#41566a}
-.total td{font-weight:bold;border-top:1px solid #8295a5}.section td{background:#edf2f6;font-weight:bold;color:#29465e}
-.barrow{margin:14px 0}.barlabel{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}.barbg{height:10px;background:#e7edf2;border-radius:10px;overflow:hidden}.barfill{height:100%;background:#3c83a8;border-radius:10px}
-.note{padding:13px;border:1px solid var(--line);border-radius:9px;margin:9px 0;background:#fff}.note h4{margin:0 0 6px;color:var(--navy)}.note p{margin:0;font-size:13px;line-height:1.5;color:#435362}
-.chat-launch{position:fixed;right:22px;bottom:22px;background:var(--green);color:white;border:0;border-radius:28px;padding:14px 18px;font-weight:bold;box-shadow:0 5px 18px #0002;cursor:pointer}
-.chat{display:none;position:fixed;right:22px;bottom:82px;width:min(370px,calc(100vw - 30px));height:480px;background:white;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 35px #13283c35;overflow:hidden;z-index:5;flex-direction:column}
-.chat.open{display:flex}.chathead{background:var(--navy);color:white;padding:14px;display:flex;justify-content:space-between;align-items:center}.chathead button{background:transparent;border:0;color:white;font-size:20px;cursor:pointer}
-.chatbody{padding:12px;overflow:auto;flex:1;background:#f7f9fb}.msg{padding:10px 12px;border-radius:12px;margin:8px 0;max-width:90%;font-size:13px;line-height:1.45;white-space:pre-wrap}.bot{background:white;border:1px solid var(--line)}.user{background:#e0eff8;margin-left:auto}.chatinput{display:flex;border-top:1px solid var(--line);padding:9px;gap:7px}.chatinput input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:10px}.chatinput button{border:0;background:var(--blue);color:white;border-radius:8px;padding:0 13px;cursor:pointer}
-.hint{font-size:11px;color:var(--muted);padding:0 12px 10px;background:#f7f9fb}
-.disclaimer{font-size:11px;color:#657585;margin-top:20px;line-height:1.5}
-@media(max-width:850px){.layout{grid-template-columns:1fr}nav{display:flex;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px}nav button{white-space:nowrap;width:auto}main{padding:16px}.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
-@media(max-width:480px){.grid{grid-template-columns:1fr 1fr}.kpi .value{font-size:19px}}
-</style></head><body>
-<header><div><h1>PT XYZ · Laporan Keuangan 2025</h1><p>Perusahaan pertambangan di Indonesia · Tahun yang berakhir 31 Desember 2025</p></div><span class="pill">DATA SIMULASI PENELITIAN</span></header>
-<div class="layout"><nav>
-<button class="active" data-page="dashboard">▦ &nbsp; Ringkasan</button>
-<button data-page="position">▤ &nbsp; Posisi Keuangan</button>
-<button data-page="income">▥ &nbsp; Laba Rugi</button>
-<button data-page="equity">▧ &nbsp; Perubahan Ekuitas</button>
-<button data-page="notes">☷ &nbsp; Catatan atas Laporan Keuangan</button>
-</nav><main>
-<section id="dashboard" class="page active">
-<div class="heading"><div><h2>Ringkasan Laporan Keuangan</h2><div class="sub">Ikhtisar kinerja dan posisi keuangan PT XYZ untuk tahun 2025</div></div><span class="sub">Dalam Rp miliar, kecuali dinyatakan lain</span></div>
-<div class="grid">
-<div class="card kpi"><div class="label">Total Aset</div><div class="value">Rp1.800,0</div><small>31 Desember 2025</small></div>
-<div class="card kpi"><div class="label">Total Liabilitas</div><div class="value">Rp920,0</div><small>51,1% dari total aset</small></div>
-<div class="card kpi"><div class="label">Pendapatan</div><div class="value">Rp1.250,0</div><small>Tahun 2025</small></div>
-<div class="card kpi"><div class="label">Laba Tahun Berjalan</div><div class="value">Rp202,5</div><small>Margin laba bersih 16,2%</small></div>
-</div>
-<div class="two">
-<div class="card"><h3>Komposisi Aset</h3>
-<div class="barrow"><div class="barlabel"><span>Aset tetap</span><b>Rp1.050,0</b></div><div class="barbg"><div class="barfill" style="width:58.3%"></div></div></div>
-<div class="barrow"><div class="barlabel"><span>Properti pertambangan</span><b>Rp280,0</b></div><div class="barbg"><div class="barfill" style="width:15.6%"></div></div></div>
-<div class="barrow"><div class="barlabel"><span>Aset lancar</span><b>Rp440,0</b></div><div class="barbg"><div class="barfill" style="width:24.4%"></div></div></div>
-<div class="barrow"><div class="barlabel"><span>Aset tidak lancar lain</span><b>Rp30,0</b></div><div class="barbg"><div class="barfill" style="width:1.7%"></div></div></div>
-</div>
-<div class="card"><h3>Ikhtisar Kinerja</h3>
-<table><tr><td>Pendapatan</td><td class="num">1.250,0</td></tr><tr><td>Laba bruto</td><td class="num">490,0</td></tr><tr><td>Laba usaha</td><td class="num">310,0</td></tr><tr><td>Laba sebelum pajak</td><td class="num">270,0</td></tr><tr class="total"><td>Laba bersih</td><td class="num">202,5</td></tr><tr><td>Arus kas operasi</td><td class="num">310,0</td></tr></table>
-</div></div>
-<div class="card" style="margin-top:14px"><h3>Ringkasan Arus Kas</h3>
-<table><tr><td>Arus kas dari aktivitas operasi</td><td class="num">310,0</td></tr>
-<tr><td>Arus kas dari aktivitas investasi</td><td class="num">(220,0)</td></tr>
-<tr><td>Arus kas dari aktivitas pendanaan</td><td class="num">(30,0)</td></tr>
-<tr class="total"><td>Kenaikan neto kas</td><td class="num">60,0</td></tr>
-<tr><td>Kas dan setara kas awal tahun</td><td class="num">120,0</td></tr>
-<tr class="total"><td>Kas dan setara kas akhir tahun</td><td class="num">180,0</td></tr></table></div>
-<div class="card" style="margin-top:14px"><h3>Indikator Keuangan</h3><div class="grid" style="margin-bottom:0">
-<div><div class="label sub">Rasio lancar</div><div class="value">1,63x</div><small class="sub">Aset lancar / liabilitas lancar</small></div>
-<div><div class="label sub">Liabilitas terhadap aset</div><div class="value">51,1%</div><small class="sub">920 / 1.800</small></div>
-<div><div class="label sub">Margin laba bruto</div><div class="value">39,2%</div><small class="sub">490 / 1.250</small></div>
-<div><div class="label sub">Margin laba bersih</div><div class="value">16,2%</div><small class="sub">202,5 / 1.250</small></div>
-</div></div>
+:root{
+  --navy:#102b46; --blue:#1769aa; --gold:#f2b544; --ink:#183047;
+  --muted:#66788a; --paper:#f4f7fb; --white:#fff; --green:#16865b; --red:#c44747;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);
+  background:radial-gradient(circle at 85% 12%,#dcecff 0,transparent 30%),linear-gradient(135deg,#eef4fa,#f9fbfd);
+  display:flex;align-items:center;justify-content:center;padding:24px}
+.app{width:min(100%,1050px);min-height:650px;background:var(--white);border-radius:26px;
+  box-shadow:0 24px 70px rgba(16,43,70,.15);overflow:hidden;display:flex;flex-direction:column}
+header{background:linear-gradient(110deg,var(--navy),#174c78);color:white;padding:26px 34px;position:relative}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--gold);display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:18px}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c6d9eb;margin-bottom:6px}
+h1{font-size:clamp(18px,2.5vw,25px);line-height:1.25;margin:0;font-weight:750}
+.header-sub{font-size:13px;color:#c9d9e8;margin:8px 0 0}
+main{padding:30px 38px 28px;flex:1;display:flex;flex-direction:column}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px}
+.topic{font-size:12px;font-weight:700;color:var(--blue);background:#eaf3fb;padding:9px 13px;border-radius:999px}
+.counter{font-size:13px;color:var(--muted);font-weight:650}
+.progress-track{height:6px;background:#e9eef4;border-radius:99px;overflow:hidden;margin-bottom:28px}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),#55a5df);transition:width .35s ease}
+.question-wrap{flex:1;display:flex;flex-direction:column}
+.q-number{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:#7a8b9b;font-weight:700;margin-bottom:12px}
+.question{font-size:clamp(21px,3vw,29px);font-weight:750;line-height:1.42;letter-spacing:-.45px;margin:0 0 25px;max-width:900px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.option{border:1.5px solid #dce5ed;background:#fbfdff;border-radius:15px;padding:17px 18px;display:flex;align-items:flex-start;gap:13px;
+  text-align:left;color:var(--ink);font-size:15px;line-height:1.45;cursor:pointer;min-height:76px;transition:.18s ease}
+.option:hover:not(:disabled){border-color:#79add6;background:#f2f8fd;transform:translateY(-2px)}
+.option:disabled{cursor:default}
+.letter{flex:0 0 30px;height:30px;border-radius:9px;background:#e9f1f8;color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:13px}
+.option.selected{border-color:var(--blue);background:#edf6fd}
+.option.correct{border-color:var(--green);background:#eaf8f1}
+.option.correct .letter{background:var(--green);color:white}
+.option.wrong{border-color:var(--red);background:#fff0f0}
+.option.wrong .letter{background:var(--red);color:white}
+.bottom{border-top:1px solid #edf1f5;margin-top:26px;padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.timer-area{display:flex;align-items:center;gap:13px}
+.timer-ring{width:54px;height:54px;position:relative;flex:none}
+.timer-ring svg{width:54px;height:54px;transform:rotate(-90deg)}
+.timer-bg{fill:none;stroke:#e8edf2;stroke-width:5}
+.timer-arc{fill:none;stroke:var(--blue);stroke-width:5;stroke-linecap:round;stroke-dasharray:150.8;stroke-dashoffset:0;transition:stroke .2s}
+.timer-arc.warning{stroke:#e39b27}
+.timer-arc.urgent{stroke:var(--red)}
+.timer-number{position:absolute;inset:0;display:grid;place-items:center;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}
+.timer-label{font-size:12px;color:var(--muted);line-height:1.5}
+.timer-label strong{display:block;color:var(--ink);font-size:13px}
+.controls{display:flex;gap:10px;align-items:center}
+button{font:inherit}
+.btn{border:0;border-radius:11px;padding:12px 19px;font-weight:750;cursor:pointer;transition:.18s}
+.btn-primary{background:var(--blue);color:white;box-shadow:0 5px 14px #1769aa30}
+.btn-primary:hover{background:#10578f;transform:translateY(-1px)}
+.btn-secondary{background:#edf2f6;color:#526679}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.status{font-size:12px;color:var(--muted);min-height:18px;margin-top:12px}
+.screen{display:none;min-height:560px;flex:1;align-items:center;justify-content:center;text-align:center;padding:35px}
+.screen.active{display:flex}
+.screen-card{max-width:650px}
+.hero-icon{width:78px;height:78px;border-radius:24px;background:#eaf3fb;color:var(--blue);display:grid;place-items:center;font-size:34px;margin:0 auto 22px}
+.screen h2{font-size:30px;margin:0 0 12px;color:var(--navy)}
+.screen p{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 24px}
+.start-meta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0 28px}
+.pill{background:#f0f4f8;padding:9px 13px;border-radius:99px;font-size:12px;color:#536b80;font-weight:650}
+.result-score{font-size:54px;font-weight:850;color:var(--blue);margin:12px 0}
+.result-grid{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px 0 26px}
+.result-item{background:#f4f7fa;border-radius:13px;padding:13px 20px;min-width:110px}
+.result-item strong{display:block;font-size:22px;color:var(--navy)}
+.result-item span{font-size:11px;color:var(--muted)}
+@media(max-width:680px){
+ body{padding:0;background:var(--paper)}.app{min-height:100vh;border-radius:0}
+ header{padding:22px 20px}main{padding:23px 20px}
+ .options{grid-template-columns:1fr}.option{min-height:62px;padding:13px}
+ .bottom{align-items:flex-start;flex-direction:column}.controls{width:100%}.controls .btn{flex:1}
+ .question{font-size:22px}.screen{min-height:calc(100vh - 150px);padding:24px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="brand">
+    <div class="logo">UMY</div>
+    <div>
+      <div class="eyebrow">Program Studi Akuntansi · UMY</div>
+      <h1>Uji Kompetensi 3 Pengantar Bisnis dan Manajemen Prodi Akuntansi UMY</h1>
+      <p class="header-sub">Evaluasi pemahaman konsep dan penerapan bisnis dan manajemen</p>
+    </div>
+  </div>
+</header>
+
+<section id="intro" class="screen active">
+  <div class="screen-card">
+    <div class="hero-icon">✦</div>
+    <h2>Siap Menguji Kompetensi?</h2>
+    <p>30 soal pilihan ganda akan ditampilkan secara berurutan. Setiap soal memiliki waktu <strong>15 detik</strong>. Pilih satu jawaban sebelum waktu habis. Jika waktu habis, sistem otomatis berpindah ke soal berikutnya.</p>
+    <div class="start-meta">
+      <span class="pill">30 Pertanyaan</span><span class="pill">15 Detik / Soal</span><span class="pill">Estimasi 7,5 Menit</span>
+    </div>
+    <button class="btn btn-primary" onclick="startQuiz()">Mulai Uji Kompetensi&nbsp; →</button>
+  </div>
 </section>
-<section id="position" class="page"><div class="heading"><div><h2>Laporan Posisi Keuangan</h2><div class="sub">Pada 31 Desember 2025</div></div><span class="sub">Dalam Rp miliar</span></div><div class="card"><div id="balanceTable"></div></div></section>
-<section id="income" class="page"><div class="heading"><div><h2>Laporan Laba Rugi</h2><div class="sub">Untuk tahun yang berakhir 31 Desember 2025</div></div><span class="sub">Dalam Rp miliar</span></div><div class="card"><div id="incomeTable"></div></div><div class="card" style="margin-top:14px"><h3>Komponen Pendapatan dan Beban</h3><div class="barrow"><div class="barlabel"><span>Pendapatan</span><b>1.250,0</b></div><div class="barbg"><div class="barfill" style="width:100%"></div></div></div><div class="barrow"><div class="barlabel"><span>Beban pokok pendapatan</span><b>760,0</b></div><div class="barbg"><div class="barfill" style="width:60.8%"></div></div></div><div class="barrow"><div class="barlabel"><span>Laba bruto</span><b>490,0</b></div><div class="barbg"><div class="barfill" style="width:39.2%"></div></div></div></div></section>
-<section id="equity" class="page"><div class="heading"><div><h2>Laporan Perubahan Ekuitas</h2><div class="sub">Untuk tahun yang berakhir 31 Desember 2025</div></div><span class="sub">Dalam Rp miliar</span></div><div class="card"><div id="equityTable"></div></div><div class="card" style="margin-top:14px"><h3>Perubahan saldo laba</h3><p class="sub">Saldo laba awal Rp132,5 miliar + laba tahun berjalan Rp202,5 miliar − dividen Rp40,0 miliar = saldo laba akhir Rp295,0 miliar.</p></div></section>
-<section id="notes" class="page"><div class="heading"><div><h2>Catatan atas Laporan Keuangan</h2><div class="sub">Penjelasan atas kebijakan dan pos-pos laporan keuangan</div></div><span class="sub">Tahun 2025</span></div><div id="notesList"></div></section>
-<p class="disclaimer">PT XYZ adalah perusahaan hipotetis. Seluruh nama, angka, transaksi, dan keadaan perusahaan dalam halaman ini merupakan data simulasi yang dibuat untuk kepentingan penelitian akademik. Informasi ini bukan laporan keuangan perusahaan nyata, bukan laporan audit, dan tidak dimaksudkan sebagai rekomendasi investasi.</p>
-</main></div>
-<button class="chat-launch" id="chatLaunch">✦ Tanya AI tentang laporan</button>
-<div class="chat" id="chatPanel"><div class="chathead"><b>Asisten AI · PT XYZ</b><button id="chatClose" aria-label="Tutup">×</button></div>
-<div class="chatbody" id="chatBody"><div class="msg bot">Halo! Saya dapat membantu menjelaskan informasi yang disajikan dalam laporan keuangan PT XYZ tahun 2025. Silakan tanyakan, misalnya: “Berapa total aset?”, “Apa laba bersih perusahaan?”, atau “Berapa jumlah pinjaman?”</div></div>
-<div class="hint">Contoh: total aset · laba bersih · arus kas operasi · provisi reklamasi</div>
-<div class="chatinput"><input id="chatInput" placeholder="Ketik pertanyaan Anda..." /><button id="chatSend">Kirim</button></div></div>
+
+<main id="quiz" style="display:none">
+  <div class="topline">
+    <span class="topic" id="topicLabel">Digitalisasi & E-Commerce</span>
+    <span class="counter" id="counter">SOAL 1 DARI 30</span>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+  <div class="question-wrap">
+    <div class="q-number" id="qNumber">PERTANYAAN 01</div>
+    <h2 class="question" id="questionText"></h2>
+    <div class="options" id="options"></div>
+  </div>
+  <div class="status" id="status" aria-live="polite">Pilih jawaban sebelum waktu habis.</div>
+  <div class="bottom">
+    <div class="timer-area">
+      <div class="timer-ring">
+        <svg viewBox="0 0 54 54" aria-hidden="true">
+          <circle class="timer-bg" cx="27" cy="27" r="24"></circle>
+          <circle class="timer-arc" id="timerArc" cx="27" cy="27" r="24"></circle>
+        </svg>
+        <div class="timer-number" id="timerNumber">15</div>
+      </div>
+      <div class="timer-label"><strong>Waktu tersisa</strong>Hitung mundur otomatis</div>
+    </div>
+    <div class="controls">
+      <button class="btn btn-secondary" id="skipBtn" onclick="nextQuestion()">Lewati</button>
+      <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" disabled>Berikutnya →</button>
+    </div>
+  </div>
+</main>
+
+<section id="result" class="screen">
+  <div class="screen-card">
+    <div class="hero-icon">✓</div>
+    <h2>Uji Kompetensi Selesai</h2>
+    <p>Terima kasih telah mengikuti Uji Kompetensi 3 Pengantar Bisnis dan Manajemen.</p>
+    <div class="result-score" id="scorePercent">0%</div>
+    <div class="result-grid">
+      <div class="result-item"><strong id="correctCount">0</strong><span>Benar</span></div>
+      <div class="result-item"><strong id="wrongCount">0</strong><span>Salah</span></div>
+      <div class="result-item"><strong id="unansweredCount">0</strong><span>Tidak dijawab</span></div>
+    </div>
+    <button class="btn btn-primary" onclick="restartQuiz()">Ulangi Uji Kompetensi ↻</button>
+  </div>
+</section>
+</div>
+
 <script>
-const D={"balance": [["ASET", "", ""], ["Aset lancar", "", ""], ["Kas dan setara kas", "180,0", ""], ["Piutang usaha", "145,0", ""], ["Persediaan", "90,0", ""], ["Biaya dibayar di muka dan aset lancar lain", "25,0", ""], ["Jumlah aset lancar", "440,0", ""], ["Aset tidak lancar", "", ""], ["Aset tetap—neto", "1.050,0", ""], ["Properti pertambangan—neto", "280,0", ""], ["Aset pajak tangguhan", "20,0", ""], ["Aset tidak lancar lain", "10,0", ""], ["Jumlah aset tidak lancar", "1.360,0", ""], ["JUMLAH ASET", "1.800,0", ""], ["LIABILITAS DAN EKUITAS", "", ""], ["Liabilitas jangka pendek", "", ""], ["Utang usaha", "125,0", ""], ["Pinjaman jangka pendek", "80,0", ""], ["Beban akrual", "45,0", ""], ["Liabilitas sewa jangka pendek", "20,0", ""], ["Jumlah liabilitas jangka pendek", "270,0", ""], ["Liabilitas jangka panjang", "", ""], ["Pinjaman jangka panjang", "430,0", ""], ["Provisi reklamasi dan pascatambang", "90,0", ""], ["Liabilitas sewa jangka panjang", "60,0", ""], ["Liabilitas pajak tangguhan", "70,0", ""], ["Jumlah liabilitas jangka panjang", "650,0", ""], ["JUMLAH LIABILITAS", "920,0", ""], ["Ekuitas", "", ""], ["Modal saham", "500,0", ""], ["Tambahan modal disetor", "80,0", ""], ["Saldo laba", "295,0", ""], ["Cadangan penghasilan komprehensif lain", "5,0", ""], ["JUMLAH EKUITAS", "880,0", ""], ["JUMLAH LIABILITAS DAN EKUITAS", "1.800,0", ""]], "income": [["Pendapatan", "1.250,0"], ["Beban pokok pendapatan", "(760,0)"], ["LABA BRUTO", "490,0"], ["Beban penjualan dan distribusi", "(55,0)"], ["Beban umum dan administrasi", "(125,0)"], ["LABA USAHA", "310,0"], ["Pendapatan lain-lain", "15,0"], ["Biaya keuangan", "(55,0)"], ["LABA SEBELUM PAJAK", "270,0"], ["Beban pajak penghasilan", "(67,5)"], ["LABA TAHUN BERJALAN", "202,5"], ["Penghasilan komprehensif lain—surplus revaluasi setelah pajak", "5,0"], ["JUMLAH LABA KOMPREHENSIF", "207,5"]], "equity": [["Saldo 1 Januari 2025", "500,0", "80,0", "132,5", "0,0", "712,5"], ["Laba tahun berjalan", "—", "—", "202,5", "—", "202,5"], ["Penghasilan komprehensif lain", "—", "—", "—", "5,0", "5,0"], ["Dividen", "—", "—", "(40,0)", "—", "(40,0)"], ["Saldo 31 Desember 2025", "500,0", "80,0", "295,0", "5,0", "880,0"]], "cashflow": [["Arus kas dari aktivitas operasi", "310,0"], ["Arus kas dari aktivitas investasi", "(220,0)"], ["Arus kas dari aktivitas pendanaan", "(30,0)"], ["KENAIKAN NETO KAS DAN SETARA KAS", "60,0"], ["Kas dan setara kas pada awal tahun", "120,0"], ["KAS DAN SETARA KAS PADA AKHIR TAHUN", "180,0"]], "notes": [["1. Informasi umum", "PT XYZ didirikan di Indonesia dan bergerak dalam kegiatan pertambangan batu bara, pengolahan, serta penjualan hasil tambang. Laporan keuangan ini mencakup tahun yang berakhir pada 31 Desember 2025."], ["2. Dasar penyusunan", "Laporan keuangan disusun berdasarkan Standar Akuntansi Keuangan yang berlaku di Indonesia dan menggunakan dasar akrual, kecuali laporan arus kas. Mata uang fungsional dan penyajian adalah Rupiah. Angka disajikan dalam miliaran Rupiah, kecuali dinyatakan lain."], ["3. Kas dan setara kas", "Kas dan setara kas pada 31 Desember 2025 sebesar Rp180,0 miliar (2024: Rp120,0 miliar), terdiri atas kas, rekening bank, dan deposito jangka pendek yang memenuhi kriteria setara kas."], ["4. Piutang usaha", "Piutang usaha neto sebesar Rp145,0 miliar. Manajemen menilai kerugian kredit ekspektasian berdasarkan informasi historis, kondisi saat ini, dan informasi berorientasi ke depan."], ["5. Persediaan", "Persediaan sebesar Rp90,0 miliar, terutama terdiri atas batu bara siap jual, suku cadang, bahan bakar, dan perlengkapan operasional. Persediaan diukur pada nilai yang lebih rendah antara biaya perolehan dan nilai realisasi neto."], ["6. Aset tetap dan properti pertambangan", "Aset tetap neto sebesar Rp1.050,0 miliar dan properti pertambangan neto sebesar Rp280,0 miliar. Aset disusutkan atau diamortisasi selama estimasi umur manfaat atau umur tambang, mana yang lebih relevan. Beban penyusutan dan amortisasi tahun 2025 termasuk dalam beban operasi dan beban pokok pendapatan."], ["7. Pinjaman", "Pinjaman jangka pendek sebesar Rp80,0 miliar dan pinjaman jangka panjang sebesar Rp430,0 miliar. Pinjaman digunakan terutama untuk modal kerja, pengembangan fasilitas produksi, dan kebutuhan investasi."], ["8. Provisi reklamasi dan pascatambang", "Provisi reklamasi dan pascatambang sebesar Rp90,0 miliar mencerminkan estimasi kini atas kewajiban pemulihan area tambang dan kegiatan pascatambang. Estimasi dapat berubah sejalan dengan rencana penutupan tambang, tingkat diskonto, dan biaya pemulihan."], ["9. Pendapatan", "Pendapatan tahun 2025 sebesar Rp1.250,0 miliar, terutama berasal dari penjualan batu bara kepada pelanggan domestik dan ekspor. Pendapatan diakui ketika pengendalian atas barang dialihkan kepada pelanggan sesuai ketentuan kontrak."], ["10. Beban pokok pendapatan", "Beban pokok pendapatan sebesar Rp760,0 miliar, terutama mencakup biaya penambangan, pengangkutan, pengolahan, bahan bakar, tenaga kerja langsung, dan penyusutan terkait produksi."], ["11. Pajak penghasilan", "Beban pajak penghasilan tahun 2025 sebesar Rp67,5 miliar. Perhitungan pajak melibatkan estimasi dan pertimbangan manajemen atas peraturan perpajakan yang berlaku."], ["12. Dividen", "Pada tahun 2025, perusahaan membagikan dividen sebesar Rp40,0 miliar. Dividen tersebut dicatat sebagai pengurang saldo laba."], ["13. Komitmen dan kontinjensi", "Dalam kegiatan normal, perusahaan dapat terlibat dalam kontrak pengadaan, jasa pengangkutan, dan kewajiban terkait izin pertambangan. Pada tanggal pelaporan, manajemen tidak mengidentifikasi perkara hukum material yang memerlukan pengakuan provisi tambahan di luar angka yang telah disajikan."], ["14. Risiko keuangan", "Risiko utama meliputi risiko kredit, likuiditas, dan pasar. Manajemen memantau eksposur melalui kebijakan penagihan, pengelolaan jatuh tempo kewajiban, serta pemantauan harga komoditas dan nilai tukar."]]};
-function fmt(v){return v}
-function tableHTML(rows,heads){let h='<table><thead><tr>'+heads.map((x,i)=>`<th class="${i?'num':''}">${x}</th>`).join('')+'</tr></thead><tbody>';rows.forEach(r=>{let cls='';let first=String(r[0]).toUpperCase();if(['ASET','LIABILITAS DAN EKUITAS','ASET LANCAR','ASET TIDAK LANCAR','LIABILITAS JANGKA PENDEK','LIABILITAS JANGKA PANJANG','EKUITAS'].includes(first))cls='section';if(first.startsWith('JUMLAH')||['LABA BRUTO','LABA USAHA','LABA SEBELUM PAJAK','LABA TAHUN BERJALAN','JUMLAH LABA KOMPREHENSIF','KENAIKAN NETO KAS DAN SETARA KAS','KAS DAN SETARA KAS PADA AKHIR TAHUN'].includes(first))cls='total';h+=`<tr class="${cls}">`+r.map((x,i)=>`<td class="${i?'num':''}">${x||''}</td>`).join('')+'</tr>'});return h+'</tbody></table>'}
-document.getElementById('balanceTable').innerHTML=tableHTML(D.balance,['Uraian','2025','']);
-document.getElementById('incomeTable').innerHTML=tableHTML(D.income,['Uraian','2025']);
-document.getElementById('equityTable').innerHTML=tableHTML(D.equity,['Uraian','Modal saham','Tambahan modal','Saldo laba','Cadangan OCI','Total']);
-document.getElementById('notesList').innerHTML=D.notes.map(n=>`<div class="note"><h4>${n[0]}</h4><p>${n[1]}</p></div>`).join('');
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.page).classList.add('active');window.scrollTo(0,0)}));
-const panel=document.getElementById('chatPanel');document.getElementById('chatLaunch').onclick=()=>panel.classList.add('open');document.getElementById('chatClose').onclick=()=>panel.classList.remove('open');
-const answers=[
-{keys:['total aset','jumlah aset'],answer:'Total aset PT XYZ pada 31 Desember 2025 adalah Rp1.800,0 miliar. Jumlah tersebut terdiri atas aset lancar Rp440,0 miliar dan aset tidak lancar Rp1.360,0 miliar.'},
-{keys:['total liabilitas','jumlah liabilitas','utang'],answer:'Total liabilitas PT XYZ pada 31 Desember 2025 adalah Rp920,0 miliar, terdiri atas liabilitas jangka pendek Rp270,0 miliar dan liabilitas jangka panjang Rp650,0 miliar.'},
-{keys:['ekuitas','modal'],answer:'Total ekuitas pada 31 Desember 2025 adalah Rp880,0 miliar, terdiri atas modal saham Rp500,0 miliar, tambahan modal disetor Rp80,0 miliar, saldo laba Rp295,0 miliar, dan cadangan penghasilan komprehensif lain Rp5,0 miliar.'},
-{keys:['pendapatan','revenue'],answer:'Pendapatan tahun 2025 sebesar Rp1.250,0 miliar. Catatan 9 menjelaskan bahwa pendapatan terutama berasal dari penjualan batu bara kepada pelanggan domestik dan ekspor.'},
-{keys:['laba bersih','laba tahun berjalan','net profit'],answer:'Laba tahun berjalan PT XYZ pada 2025 sebesar Rp202,5 miliar. Laba sebelum pajak sebesar Rp270,0 miliar dan beban pajak penghasilan sebesar Rp67,5 miliar.'},
-{keys:['laba bruto','gross profit'],answer:'Laba bruto tahun 2025 sebesar Rp490,0 miliar, yaitu pendapatan Rp1.250,0 miliar dikurangi beban pokok pendapatan Rp760,0 miliar.'},
-{keys:['arus kas operasi','cash flow operasi'],answer:'Arus kas dari aktivitas operasi pada 2025 sebesar Rp310,0 miliar. Arus kas investasi sebesar negatif Rp220,0 miliar dan arus kas pendanaan sebesar negatif Rp30,0 miliar.'},
-{keys:['kas','cash'],answer:'Kas dan setara kas pada 31 Desember 2025 sebesar Rp180,0 miliar, meningkat dari Rp120,0 miliar pada awal tahun.'},
-{keys:['pinjaman','utang jangka panjang','utang jangka pendek'],answer:'Pinjaman terdiri atas pinjaman jangka pendek Rp80,0 miliar dan pinjaman jangka panjang Rp430,0 miliar. Rincian tersebut dijelaskan pada Catatan 7.'},
-{keys:['reklamasi','pascatambang'],answer:'Provisi reklamasi dan pascatambang sebesar Rp90,0 miliar. Catatan 8 menjelaskan bahwa angka tersebut mencerminkan estimasi kewajiban pemulihan area tambang dan kegiatan pascatambang.'},
-{keys:['dividen'],answer:'Perusahaan membagikan dividen sebesar Rp40,0 miliar pada 2025. Dividen dicatat sebagai pengurang saldo laba.'},
-{keys:['rasio lancar','current ratio'],answer:'Rasio lancar berdasarkan angka laporan adalah sekitar 1,63 kali, dihitung dari aset lancar Rp440,0 miliar dibagi liabilitas jangka pendek Rp270,0 miliar.'}
+const questions = [{"question": "Sebuah usaha pakaian mulai menjual produknya melalui marketplace selain toko fisik. Manfaat strategis utama dari langkah digitalisasi tersebut adalah ....", "options": {"A": "Menghilangkan seluruh biaya operasional", "B": "Memperluas jangkauan pasar dan memudahkan transaksi", "C": "Menjamin semua produk terjual", "D": "Menghapus kebutuhan pelayanan pelanggan"}, "answer": "B"}, {"question": "Dalam pemasaran e-commerce, conversion rate menunjukkan ....", "options": {"A": "Persentase pengunjung yang melakukan tindakan pembelian atau konversi", "B": "Jumlah produk yang disimpan di gudang", "C": "Total biaya pengiriman dalam satu periode", "D": "Rata-rata jumlah karyawan yang melayani pesanan"}, "answer": "A"}, {"question": "Sebuah toko daring memiliki banyak pengunjung, tetapi hanya sedikit yang menyelesaikan pembelian. Tindakan yang paling tepat untuk mengevaluasi masalah tersebut adalah ....", "options": {"A": "Menambah variasi warna logo", "B": "Mengurangi frekuensi pencatatan transaksi", "C": "Menganalisis proses checkout dan faktor yang menyebabkan pelanggan membatalkan pesanan", "D": "Menghentikan seluruh kegiatan promosi"}, "answer": "C"}, {"question": "Strategi pemasaran digital yang menggunakan konten informatif untuk menarik dan mempertahankan calon pelanggan disebut ....", "options": {"A": "Personal selling", "B": "Content marketing", "C": "Direct costing", "D": "Market skimming"}, "answer": "B"}, {"question": "Dalam segmentasi pasar e-commerce, pengelompokan konsumen berdasarkan usia, pendapatan, dan tingkat pendidikan termasuk segmentasi ....", "options": {"A": "Geografis", "B": "Psikografis", "C": "Demografis", "D": "Perilaku"}, "answer": "C"}, {"question": "Sebuah perusahaan memberikan kode diskon khusus kepada pelanggan yang pernah membeli produknya. Tujuan utama strategi tersebut adalah ....", "options": {"A": "Meningkatkan pembelian ulang dan loyalitas pelanggan", "B": "Mengurangi kualitas layanan", "C": "Menghilangkan kebutuhan pengelolaan data pelanggan", "D": "Membatasi komunikasi dengan pelanggan"}, "answer": "A"}, {"question": "Ulasan dan penilaian pelanggan pada marketplace penting bagi penjual karena ....", "options": {"A": "Selalu menjamin produk bebas dari cacat", "B": "Menggantikan seluruh fungsi promosi", "C": "Dapat membangun kepercayaan calon pembeli dan menjadi masukan perbaikan", "D": "Menentukan harga jual secara otomatis"}, "answer": "C"}, {"question": "Risiko yang perlu diperhatikan ketika perusahaan mengelola transaksi e-commerce adalah ....", "options": {"A": "Tidak adanya kebutuhan pencatatan persediaan", "B": "Kebocoran data pelanggan dan penyalahgunaan informasi pembayaran", "C": "Hilangnya seluruh persaingan pasar", "D": "Tidak perlunya kebijakan pengembalian barang"}, "answer": "B"}, {"question": "Sistem Informasi Manajemen (SIM) terutama dirancang untuk ....", "options": {"A": "Mendukung pengelolaan informasi dan pengambilan keputusan manajerial", "B": "Menggantikan seluruh tanggung jawab manajer", "C": "Menghilangkan kebutuhan perencanaan organisasi", "D": "Menyimpan data tanpa proses pengolahan"}, "answer": "A"}, {"question": "Data penjualan harian yang telah diringkas menjadi laporan penjualan bulanan merupakan contoh ....", "options": {"A": "Data yang belum diproses", "B": "Informasi hasil pengolahan data", "C": "Opini pribadi pelanggan", "D": "Aset fisik perusahaan"}, "answer": "B"}, {"question": "Sistem Point of Sale (POS) pada toko ritel bermanfaat untuk ....", "options": {"A": "Mengelola transaksi penjualan dan memperbarui data persediaan", "B": "Menentukan visi dan misi perusahaan", "C": "Menggantikan seluruh kegiatan pemasaran", "D": "Menghapus kebutuhan pengendalian kas"}, "answer": "A"}, {"question": "Integrasi sistem penjualan, persediaan, pembelian, dan keuangan dalam satu platform perusahaan merupakan karakteristik utama ....", "options": {"A": "Sistem pengarsipan manual", "B": "Enterprise Resource Planning (ERP)", "C": "Iklan berbasis mesin pencari", "D": "Segmentasi pasar"}, "answer": "B"}, {"question": "Manajer produksi menggunakan laporan persediaan terkini untuk menentukan jumlah bahan baku yang perlu dibeli. Dalam kasus ini, SIM membantu manajer ....", "options": {"A": "Mengambil keputusan operasional berdasarkan informasi", "B": "Menghindari seluruh risiko bisnis", "C": "Menghapus kebutuhan koordinasi antardepartemen", "D": "Menentukan selera konsumen tanpa data"}, "answer": "A"}, {"question": "Salah satu alasan perusahaan menerapkan komputasi awan (cloud computing) adalah ....", "options": {"A": "Data hanya dapat diakses dari satu komputer", "B": "Perusahaan tidak lagi membutuhkan keamanan informasi", "C": "Sumber daya komputasi dan data dapat diakses melalui jaringan sesuai hak akses", "D": "Seluruh biaya teknologi menjadi nol"}, "answer": "C"}, {"question": "Praktik keamanan informasi yang paling tepat bagi karyawan perusahaan adalah ....", "options": {"A": "Menggunakan kata sandi yang sama untuk semua akun", "B": "Membagikan kode OTP kepada rekan kerja", "C": "Mengaktifkan autentikasi multifaktor dan menjaga kerahasiaan kredensial", "D": "Membuka semua lampiran email tanpa pemeriksaan"}, "answer": "C"}, {"question": "Seorang wirausahawan menemukan bahwa mahasiswa membutuhkan makanan sehat dengan harga terjangkau di sekitar kampus. Langkah tersebut merupakan bagian dari ....", "options": {"A": "Identifikasi peluang usaha", "B": "Penghapusan risiko usaha", "C": "Penyusunan laporan arus kas", "D": "Evaluasi kinerja karyawan"}, "answer": "A"}, {"question": "Proposisi nilai (value proposition) dalam model bisnis menjelaskan ....", "options": {"A": "Jumlah karyawan yang dimiliki perusahaan", "B": "Nilai atau manfaat utama yang ditawarkan kepada pelanggan", "C": "Besarnya pajak yang harus dibayar", "D": "Jadwal kerja seluruh bagian perusahaan"}, "answer": "B"}, {"question": "Dalam analisis SWOT, kemampuan perusahaan memiliki jaringan distribusi yang luas termasuk ....", "options": {"A": "Weakness", "B": "Threat", "C": "Opportunity", "D": "Strength"}, "answer": "D"}, {"question": "Seorang calon pengusaha menguji produk dalam jumlah kecil kepada sekelompok calon pelanggan sebelum memproduksinya secara massal. Tujuan utama kegiatan tersebut adalah ....", "options": {"A": "Memastikan tidak ada pesaing di pasar", "B": "Menguji penerimaan pasar dan memperoleh umpan balik", "C": "Menghindari penyusunan rencana bisnis", "D": "Menetapkan laba tanpa menghitung biaya"}, "answer": "B"}, {"question": "Bagian business plan yang menjelaskan target konsumen, pesaing, dan kondisi permintaan pasar adalah ....", "options": {"A": "Analisis pasar", "B": "Struktur organisasi", "C": "Rencana produksi", "D": "Lampiran administrasi"}, "answer": "A"}, {"question": "Dalam business plan, proyeksi arus kas digunakan terutama untuk ....", "options": {"A": "Mengukur popularitas merek di media sosial", "B": "Memperkirakan penerimaan dan pengeluaran kas serta kebutuhan pendanaan", "C": "Menentukan desain kemasan produk", "D": "Mengidentifikasi gaya kepemimpinan pesaing"}, "answer": "B"}, {"question": "Sebuah usaha memiliki penjualan yang meningkat, tetapi terus mengalami kerugian karena biaya operasional terlalu tinggi. Kesimpulan yang paling tepat adalah ....", "options": {"A": "Pertumbuhan penjualan selalu berarti usaha menguntungkan", "B": "Usaha tidak perlu mengevaluasi biaya", "C": "Pengusaha perlu mengevaluasi struktur biaya dan efisiensi operasional", "D": "Kerugian tidak berhubungan dengan pengelolaan bisnis"}, "answer": "C"}, {"question": "Persamaan dasar akuntansi yang benar adalah ....", "options": {"A": "Aset = Liabilitas + Ekuitas", "B": "Aset = Pendapatan - Beban", "C": "Ekuitas = Aset + Liabilitas", "D": "Liabilitas = Aset + Ekuitas"}, "answer": "A"}, {"question": "Pemilik menyetorkan uang tunai sebagai modal awal perusahaan. Dampak transaksi tersebut terhadap persamaan dasar akuntansi adalah ....", "options": {"A": "Aset bertambah dan ekuitas bertambah", "B": "Aset berkurang dan liabilitas bertambah", "C": "Aset bertambah dan beban bertambah", "D": "Liabilitas berkurang dan ekuitas berkurang"}, "answer": "A"}, {"question": "Perusahaan membeli perlengkapan secara tunai. Pengaruh transaksi tersebut adalah ....", "options": {"A": "Total aset bertambah dan ekuitas bertambah", "B": "Satu jenis aset bertambah dan aset kas berkurang", "C": "Liabilitas bertambah dan pendapatan bertambah", "D": "Beban langsung bertambah sebesar transaksi"}, "answer": "B"}, {"question": "Laporan keuangan yang menunjukkan pendapatan dan beban perusahaan selama periode tertentu adalah ....", "options": {"A": "Laporan posisi keuangan", "B": "Laporan laba rugi", "C": "Laporan perubahan ekuitas saja", "D": "Catatan atas laporan keuangan"}, "answer": "B"}, {"question": "Jika pendapatan perusahaan sebesar Rp120 juta dan total beban sebesar Rp90 juta, laba bersih perusahaan adalah ....", "options": {"A": "Rp20 juta", "B": "Rp25 juta", "C": "Rp30 juta", "D": "Rp210 juta"}, "answer": "C"}, {"question": "Rasio lancar (current ratio) dihitung dengan membandingkan ....", "options": {"A": "Laba bersih dengan penjualan", "B": "Aset lancar dengan liabilitas lancar", "C": "Total liabilitas dengan total ekuitas", "D": "Penjualan dengan total aset"}, "answer": "B"}, {"question": "Perusahaan memiliki aset lancar Rp150 juta dan liabilitas lancar Rp100 juta. Nilai current ratio perusahaan adalah ....", "options": {"A": "0,67 kali", "B": "1,0 kali", "C": "1,5 kali", "D": "2,5 kali"}, "answer": "C"}, {"question": "Margin laba bersih (net profit margin) yang meningkat, dengan faktor lain tetap, menunjukkan bahwa ....", "options": {"A": "Perusahaan menghasilkan laba bersih yang lebih besar untuk setiap rupiah penjualan", "B": "Perusahaan selalu memiliki kas yang lebih besar", "C": "Seluruh liabilitas perusahaan telah dilunasi", "D": "Jumlah aset perusahaan pasti menurun"}, "answer": "A"}];
+const topics = [
+  {start:0,end:7,label:"Digitalisasi & Pemasaran E-Commerce"},
+  {start:8,end:14,label:"Sistem Informasi Manajemen & Teknologi Bisnis"},
+  {start:15,end:21,label:"Kewirausahaan & Business Plan"},
+  {start:22,end:29,label:"Akuntansi & Analisis Kinerja"}
 ];
-function addMsg(text,who){let d=document.createElement('div');d.className='msg '+who;d.textContent=text;document.getElementById('chatBody').appendChild(d);document.getElementById('chatBody').scrollTop=99999}
-function send(){let inp=document.getElementById('chatInput');let q=inp.value.trim();if(!q)return;addMsg(q,'user');inp.value='';let low=q.toLowerCase();let found=answers.find(a=>a.keys.some(k=>low.includes(k)));let reply=found?found.answer:'Saya belum menemukan jawaban langsung untuk pertanyaan tersebut pada informasi ringkas yang tersedia. Coba tanyakan tentang aset, liabilitas, ekuitas, pendapatan, laba, arus kas, pinjaman, dividen, atau provisi reklamasi. Anda juga dapat memeriksa bagian Catatan atas Laporan Keuangan.';setTimeout(()=>addMsg(reply,'bot'),250)}
-document.getElementById('chatSend').onclick=send;document.getElementById('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
-</script></body></html>
+const DURATION = 15;
+const CIRCUMFERENCE = 2 * Math.PI * 24;
+let index = 0, remaining = DURATION, interval = null, locked = false;
+let responses = Array(questions.length).fill(null);
+let correct = 0, wrong = 0, unanswered = 0;
+
+const $ = id => document.getElementById(id);
+function show(id){ $("intro").classList.remove("active"); $("result").classList.remove("active"); $("quiz").style.display="none"; if(id==="intro"||id==="result") $(id).classList.add("active"); else $("quiz").style.display="flex"; }
+function topicFor(i){ return topics.find(t=>i>=t.start && i<=t.end).label; }
+
+function startQuiz(){
+  clearInterval(interval); index=0; responses=Array(questions.length).fill(null);
+  correct=wrong=unanswered=0; show("quiz"); renderQuestion(); beginTimer();
+}
+function renderQuestion(){
+  locked=false; remaining=DURATION;
+  const q=questions[index];
+  $("counter").textContent=`SOAL ${index+1} DARI ${questions.length}`;
+  $("qNumber").textContent=`PERTANYAAN ${String(index+1).padStart(2,"0")}`;
+  $("topicLabel").textContent=topicFor(index);
+  $("questionText").textContent=q.question;
+  $("progress").style.width=`${(index/questions.length)*100}%`;
+  $("status").textContent="Pilih satu jawaban sebelum waktu habis.";
+  $("nextBtn").disabled=true;
+  $("nextBtn").textContent=index===questions.length-1?"Lihat Hasil →":"Berikutnya →";
+  $("options").innerHTML="";
+  Object.entries(q.options).forEach(([letter,value])=>{
+    const btn=document.createElement("button");
+    btn.className="option"; btn.type="button";
+    btn.innerHTML=`<span class="letter">${letter}</span><span></span>`;
+    btn.querySelector("span:last-child").textContent=value;
+    btn.addEventListener("click",()=>chooseAnswer(letter,btn));
+    $("options").appendChild(btn);
+  });
+  updateTimer();
+}
+function beginTimer(){
+  clearInterval(interval);
+  interval=setInterval(()=>{
+    remaining=Math.max(0,remaining-0.1);
+    updateTimer();
+    if(remaining<=0){clearInterval(interval); timeExpired();}
+  },100);
+}
+function updateTimer(){
+  const shown=Math.ceil(remaining);
+  $("timerNumber").textContent=shown;
+  $("timerArc").style.strokeDasharray=CIRCUMFERENCE;
+  $("timerArc").style.strokeDashoffset=CIRCUMFERENCE*(1-remaining/DURATION);
+  $("timerArc").classList.toggle("warning",remaining<=7 && remaining>3);
+  $("timerArc").classList.toggle("urgent",remaining<=3);
+}
+function chooseAnswer(letter,button){
+  if(locked)return;
+  locked=true; responses[index]=letter;
+  const q=questions[index];
+  document.querySelectorAll(".option").forEach(b=>b.disabled=true);
+  if(letter===q.answer){
+    correct++; button.classList.add("correct");
+    $("status").textContent="Benar! Jawaban tepat.";
+  }else{
+    wrong++; button.classList.add("wrong");
+    const correctButton=[...document.querySelectorAll(".option")].find(b=>b.querySelector(".letter").textContent===q.answer);
+    if(correctButton)correctButton.classList.add("correct");
+    $("status").textContent=`Belum tepat. Jawaban yang benar: ${q.answer}.`;
+  }
+  $("nextBtn").disabled=false;
+}
+function timeExpired(){
+  if(!locked){unanswered++; responses[index]="TIMEOUT"; $("status").textContent="Waktu habis. Soal akan dilewati otomatis."; }
+  document.querySelectorAll(".option").forEach(b=>b.disabled=true);
+  setTimeout(nextQuestion,850);
+}
+function nextQuestion(){
+  if(index>=questions.length-1){finishQuiz();return;}
+  clearInterval(interval); index++; renderQuestion(); beginTimer();
+}
+function finishQuiz(){
+  clearInterval(interval);
+  $("progress").style.width="100%";
+  const total=questions.length;
+  $("scorePercent").textContent=`${Math.round(correct/total*100)}%`;
+  $("correctCount").textContent=correct;
+  $("wrongCount").textContent=wrong;
+  $("unansweredCount").textContent=unanswered;
+  show("result");
+}
+function restartQuiz(){startQuiz();}
+</script>
+</body>
+</html>
